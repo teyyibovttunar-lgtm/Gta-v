@@ -51,5 +51,3 @@ jobs:
             if ($i % 10 -eq 0) {
                 Write-Host "🟢 Windows RDP Active: $i / $totalMinutes minutes"
             }
-        }# Useful references:
-}
